@@ -1,0 +1,3635 @@
+[33mcommit 89f8bef257334e7023cbf812e71b09e8dfb99ca7[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Thu Dec 17 15:40:19 2026 +0200
+
+    sem 9
+
+[33mcommit 8b4101e2a2590a986e0e93d6ece1044e6ec35633[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Fri Dec 11 15:42:47 2026 +0200
+
+    sem 8
+
+[33mcommit b296f1140c837f6197e11875c2a39f005edd0064[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Thu Dec 3 14:41:06 2026 +0200
+
+    sem 7
+
+[33mcommit 3721ebaa742add29b19dcd5eae58b2ac74b0c324[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Thu Nov 19 12:20:25 2026 +0200
+
+    sem 6
+
+[33mcommit f10619db2f167340539ea5dca86f594a995b697f[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Thu Nov 5 14:57:45 2026 +0200
+
+    sem 5
+
+[33mcommit 6c483c3376c2c014685b43592dfae77760287c91[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Thu Nov 5 14:54:21 2026 +0200
+
+    sem 4
+
+[33mcommit 518706726d4152e3f3c5734392470d96c905478c[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Fri Oct 23 16:12:00 2026 +0300
+
+    sem 3
+
+[33mcommit fd28dec8e59c546827e9d7bcceaf07c6b805d476[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Tue Oct 13 20:35:47 2026 +0300
+
+    sem 2
+
+[33mcommit b90408db9adf0f6195e162eee5b0b0cc8b9fa142[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Thu Oct 8 14:47:23 2026 +0300
+
+    sem 1
+
+[33mcommit 5fb27c8ea462bd4b7581eb6506a3820e31165132[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Wed Oct 7 17:15:07 2026 +0300
+
+    clean repo
+
+[33mcommit c46b4e07b9d96f8e257da96e45478e8eb083ddbf[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Tue Jan 13 22:26:54 2026 +0200
+
+    sem 11 solutions
+
+[33mcommit 8695115972c3fe4a9e2fb5394a54bf8a1c817000[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Tue Jan 13 12:53:15 2026 +0200
+
+    refactor repo
+
+[33mcommit be9b6602e39c61beb45cada81e6d7db745e981ca[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Mon Jan 12 16:49:32 2026 +0200
+
+    sem 13
+
+[33mcommit f78e2cddba53c39d6287b25ca82c3bd18af24cf5[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Mon Jan 5 18:48:16 2026 +0200
+
+    sem 11,12
+
+[33mcommit 10120175127f068abdbba48e32c82b1544053a81[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Mon Dec 15 10:51:23 2025 +0200
+
+    sem 9,10
+
+[33mcommit 747cbd6ad9d4e99d1e321bf7a37d3c2cda366f3c[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Mon Dec 1 17:21:35 2025 +0200
+
+    sem 8
+
+[33mcommit 10031f2eab32397d32e5f67844f50b5a88c94a37[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Mon Nov 24 12:03:56 2025 +0200
+
+    sem 6,7
+
+[33mcommit 8e3979bbf75c1fbb345ef7e10fa5efad3e3129ff[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Tue Nov 18 17:42:21 2025 +0200
+
+    move file location
+
+[33mcommit 8be5413e2ad25d93e840f1f00af8761985eb33b4[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Tue Nov 18 17:39:12 2025 +0200
+
+    sem 5
+
+[33mcommit 2722f29bf7ade79db1f69125498f84fad332869e[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Mon Nov 10 21:51:17 2025 +0200
+
+    sem 4
+
+[33mcommit 650f619c777c52296923c3118aeb3c8608d3309e[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Mon Oct 27 16:16:34 2025 +0200
+
+    sem 3
+
+[33mcommit 4487fe00150daedb3456efec5c4cad20c763e7e8[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Mon Oct 20 16:30:18 2025 +0300
+
+    sem 2
+
+[33mcommit bbde160507d384e996172b10ed93009c01253171[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Mon Oct 6 17:05:34 2025 +0300
+
+    sem 1
+
+[33mcommit bb55117977fd0f787c36905765607b88c2db5cc1[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Tue Jan 28 19:12:10 2025 +0200
+
+    sem 12, 13, 14
+
+[33mcommit a051d775b6c554b5696501ea64ce0771c9f90e52[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Tue Jan 7 19:32:52 2025 +0200
+
+    sem 11
+
+[33mcommit 2cc250aa54e7bfa1cb4d86c3b1a74573e543994e[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Sat Dec 14 17:13:57 2024 +0200
+
+    sem 10
+
+[33mcommit 7742351a826e09fa482676b32001fe5001350cb3[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Thu Dec 5 12:26:06 2024 +0200
+
+    sem 9
+
+[33mcommit ec6334317dc0b1c593cc88c4f1ab5a26077bb057[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Wed Nov 27 00:09:00 2024 +0200
+
+    sem 8
+
+[33mcommit 85535207d7a196732755aa03a3c1a1ba54f34d30[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Tue Nov 19 11:33:12 2024 +0200
+
+    sem 7
+
+[33mcommit 9ca3fe6863d364b174b1b6dba30e5cbd0e02546b[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Tue Nov 12 16:57:19 2024 +0200
+
+    sem 6
+
+[33mcommit bf1ebff5ef435dd17576da72162387d07c7ce763[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Tue Nov 5 16:00:31 2024 +0200
+
+    sem 5
+
+[33mcommit 430302918cca5e2b9509b3147aca500e84a989f8[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Tue Oct 22 21:58:41 2024 +0300
+
+    add lcm example
+
+[33mcommit 7adb2f56464bd47c3784dc981c27a35da0a75334[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Tue Oct 22 15:36:52 2024 +0300
+
+    sem 3
+
+[33mcommit 608e9bb408fa066bc55a724c6b98977cd4b81503[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Tue Oct 15 17:28:39 2024 +0300
+
+    sem 2
+
+[33mcommit 3958404196005cdbee3f04913697140c7b69cbf2[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Mon Oct 14 22:34:10 2024 +0300
+
+    update task 4
+
+[33mcommit 1c076b05f9b2ab50da47ef99f81802f3e1a31a31[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Mon Oct 14 22:05:38 2024 +0300
+
+    fix sentence
+
+[33mcommit 1dd45ff6c476c19e122f5bf9cb3b5e860fb51d68[m
+Author: Maria Grozdeva <maria.grozdeva@dxc.com>
+Date:   Tue Oct 8 16:23:19 2024 +0300
+
+    sem 1
+
+[33mcommit a19531d13d36463f92d92effac50ca37e960978e[m
+Author: Maria Grozdeva <mggrozdeva@gmail.com>
+Date:   Sat Oct 5 15:53:37 2024 +0300
+
+    add readme
+
+[33mcommit 67304530d064dd3b551040b9a201a4058a6045dc[m
+Author: Maria Grozdeva <mggrozdeva@gmail.com>
+Date:   Sat Oct 5 15:44:18 2024 +0300
+
+    up 24/25
+
+[33mcommit 0fe9bc2ebfcc1bd40f6977dd0ac0dfbce7f54e9e[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Feb 27 11:29:11 2024 +0200
+
+    Update StringExamples.cpp
+
+[33mcommit c2047fb60fc9efba967940118c65fbcad0905cb2[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Jan 20 17:43:11 2024 +0200
+
+    Update Task09.cpp
+
+[33mcommit c057e1e5ff77c527851f1b63371867b42da87fd6[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Jan 20 17:42:00 2024 +0200
+
+    Update Task09.cpp
+
+[33mcommit 5aa72b517e8a0168649679c18d30c9561ab69732[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Jan 20 13:16:38 2024 +0200
+
+    Rename Task08.cpp to Task09.cpp
+
+[33mcommit 026053670f129995dfd4bbcd7d67f0d1e196ae3c[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Jan 9 23:25:19 2024 +0200
+
+    Update Higher-OrderFunctions_2.cpp
+
+[33mcommit 8c5c092845e6a710842a102c554d12f92c05af45[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Jan 9 23:23:55 2024 +0200
+
+    Update SortWithComparator.cpp
+
+[33mcommit 7b2616cd324e0f012c9a23dc1c72c36de51776fc[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Jan 9 23:21:40 2024 +0200
+
+    Update Higher-OrderFunctions_2.cpp
+
+[33mcommit 83397f8894f26e7ef36b0ed1bda36e1c0aea48ee[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Jan 9 23:20:25 2024 +0200
+
+    Update Higher-OrderFunctions.cpp
+
+[33mcommit 9f864e00faeeeab66feda1714908f53afed1701c[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Jan 9 23:16:08 2024 +0200
+
+    Create Higher-OrderFunctions_2.cpp
+
+[33mcommit c6cc69aba29ff0e0dd988bd28fb45719d0fd0053[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Jan 9 23:04:04 2024 +0200
+
+    Update BitstringsEqualOnesCountInBothHalves.cpp
+
+[33mcommit 01af4a4ea3c65fe326e77991ea031f1aa99b0426[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Jan 9 22:51:53 2024 +0200
+
+    Update README.md
+
+[33mcommit 3bc3825ba4408fb2b8bbd1a1bbe0be474b0ea988[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Jan 9 22:48:40 2024 +0200
+
+    Add files via upload
+
+[33mcommit 090ec08b9a230fe0dea4232eff6200d42aea7fc4[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Jan 7 08:49:39 2024 +0200
+
+    Update README.md
+
+[33mcommit dfe148311e6d808dad025fcd56c921cc1f9593b8[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Jan 7 00:35:04 2024 +0200
+
+    Update Task03.cpp
+
+[33mcommit 9fd0594c572e1d76a8a88a831ae1a631f1ef8189[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Jan 6 22:59:36 2024 +0200
+
+    Update Task02_DynamicProgramming.cpp
+
+[33mcommit 4047b99dd1bca49e09d9f078d4327393ea567f75[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Jan 6 22:55:17 2024 +0200
+
+    Update README.md
+
+[33mcommit 6f7b8985c67283bcbdc8d7589f732ca6305f77a0[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Jan 6 22:53:58 2024 +0200
+
+    Update README.md
+
+[33mcommit 9050a6f2ad068f07320ed43ba327ae6fb151ead6[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Jan 6 22:49:46 2024 +0200
+
+    Update README.md
+
+[33mcommit 12a60954267dab370fc754cd8e6d06cb03a8fda1[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Jan 6 22:46:44 2024 +0200
+
+    Update README.md
+
+[33mcommit 381b6cd2687a20e38eea307203ab9491f4b0be28[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Jan 6 22:41:53 2024 +0200
+
+    Add files via upload
+
+[33mcommit 414f9163def7219762e12fc16605041929d424d4[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Jan 6 22:41:07 2024 +0200
+
+    Add files via upload
+
+[33mcommit 7ab09a0c1c3064a538f8591e5d1d8d3fc1420fd1[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Jan 6 22:40:33 2024 +0200
+
+    Update README.md
+
+[33mcommit 78034b84e83b375a8f72f75072b05f04af40617d[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Jan 6 22:30:20 2024 +0200
+
+    Update README.md
+
+[33mcommit b924271ccf00fc967d42a111b90fab557d0c784c[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Jan 6 16:55:03 2024 +0200
+
+    Update README.md
+
+[33mcommit 63a3989ca46e204413ba80441701911d52f614e0[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Jan 6 16:54:32 2024 +0200
+
+    Add files via upload
+
+[33mcommit 82a7ff7fd7b16cf6f861bc3f5ed3d2863dcb412e[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Jan 6 16:54:14 2024 +0200
+
+    Delete Sem_13/Tower-Of-Hanoi.png
+
+[33mcommit dae37591bee158abd5cb6b066580ef0f0be1af65[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Jan 6 16:53:25 2024 +0200
+
+    Add files via upload
+
+[33mcommit 10e70185bfd6fce0fbc772829994faf216de53a5[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Jan 5 18:25:38 2024 +0200
+
+    Update README.md
+
+[33mcommit 00c6d6827e41eac74dad13635efa1452be10c1eb[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Jan 5 18:21:25 2024 +0200
+
+    Update README.md
+
+[33mcommit 9dad3b9008b2875fe598c14e4b7d8edaa24dd387[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Jan 4 21:28:14 2024 +0200
+
+    Update README.md
+
+[33mcommit 2ffd3d9f504fea6b9ed6e54f4aef72b9c03b6147[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Jan 4 21:26:08 2024 +0200
+
+    Update README.md
+
+[33mcommit 9a9bf3452a83e751bb302c66793138266d74a32e[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Jan 4 21:24:59 2024 +0200
+
+    Add files via upload
+
+[33mcommit 2005817ba157d80d6df70e78358d854e3543f8e7[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Jan 4 21:22:15 2024 +0200
+
+    Add files via upload
+
+[33mcommit 49775a9493c9b23a30a52cc370333ee00e1cace4[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Jan 3 17:15:25 2024 +0200
+
+    Update README.md
+
+[33mcommit 14be30aa1ba0bcaf4a535801216c094d28e5847a[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Jan 3 17:14:15 2024 +0200
+
+    Update README.md
+
+[33mcommit 9c301b774a01e2ea3ea20a45e7e2bd89e06f23a9[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Jan 3 17:12:37 2024 +0200
+
+    Update README.md
+
+[33mcommit 1f52c0f6184efb2c88383e8d2219a63df31753ef[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Jan 3 17:12:03 2024 +0200
+
+    Update README.md
+
+[33mcommit dc048f097d6980fee4a6f5afa3904ee01702bd81[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Dec 21 13:22:12 2023 +0200
+
+    Update Task02.cpp
+
+[33mcommit dd5d7750cd3ece11d931e88eeb808a37e973541f[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Dec 21 13:21:12 2023 +0200
+
+    Update Task02.cpp
+
+[33mcommit 7a36773c5c6a399a68bdad1c530bf5a431cbb5b6[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 19 15:16:33 2023 +0200
+
+    Update Task02.cpp
+
+[33mcommit 746a02bddbc735c33aafed87d4eafdca1b5170e4[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 19 15:08:23 2023 +0200
+
+    Update README.md
+
+[33mcommit ff31a7d59b70c80f61783384d3dd024334f2c477[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 19 15:07:57 2023 +0200
+
+    Update README.md
+
+[33mcommit 7884579ee4b86642f301e4f4835d473390a4482d[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 19 15:06:15 2023 +0200
+
+    Add files via upload
+
+[33mcommit fde1672a6d2eecd92abd7faf23789dc54356d78a[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Dec 13 14:03:17 2023 +0200
+
+    Update Task04.cpp
+
+[33mcommit 9dbbe0d9cceeabb7cd9695e79cc672609613df27[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 12 15:18:05 2023 +0200
+
+    Update Task04.cpp
+
+[33mcommit 091f9e4aed13ebd9a51544263f908c873aba53c7[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 12 15:17:04 2023 +0200
+
+    Update Task04.cpp
+
+[33mcommit 2d729fdbbe93ddc324bfe1bf4d800312d0b107f3[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 12 14:53:10 2023 +0200
+
+    Update README.md
+
+[33mcommit f8cc730537d10b8a42cc17b5e9cca5260c547ca8[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 12 14:52:30 2023 +0200
+
+    Update README.md
+
+[33mcommit f6b37202ad76554cbf2913f1a7383802d14136f3[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 12 14:50:43 2023 +0200
+
+    Add files via upload
+
+[33mcommit 4d9fb1efdfa9e3dfdf74419878b4dc562bb2c0c1[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 12 14:50:14 2023 +0200
+
+    Update README.md
+
+[33mcommit 53130c453b30ad0e29083e5b2db2ea812486acd0[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 12 01:57:42 2023 +0200
+
+    Update Task06.cpp
+
+[33mcommit 665d1af35a66b092a957f4f2e565af10e58fe432[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 12 01:55:15 2023 +0200
+
+    Update Task06.cpp
+
+[33mcommit ad82db825c880f2c8bcf43b6e1ea3f14f2b266b5[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 12 00:15:28 2023 +0200
+
+    Update StringExamples.cpp
+
+[33mcommit efe57bc0324b914c53bd193156311c3be2f4759c[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 5 14:41:19 2023 +0200
+
+    Add files via upload
+
+[33mcommit 343648dcb7b6df2c62323fb63665e42cc15ff55e[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 5 14:31:35 2023 +0200
+
+    Update README.md
+
+[33mcommit 004a9838dd30e84c2949212da4bf7287febdc7c8[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 20:11:22 2023 +0200
+
+    Update README.md
+
+[33mcommit 1ee5c3e5ec9b6a01da114a8abd5e69f3a10890ec[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 20:09:24 2023 +0200
+
+    Add files via upload
+
+[33mcommit 9c19597adb1ec3f0027d63524c13c136b900b7f7[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 20:08:56 2023 +0200
+
+    Delete Sem_03/while.png
+
+[33mcommit 08d83879e95253c62e247100363f16d7984022c5[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 20:08:43 2023 +0200
+
+    Delete Sem_03/Drawings.txt
+
+[33mcommit e53f92f5a60cd9cf7a2cc60fa75f4390cd8a9837[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 19:20:45 2023 +0200
+
+    Update README.md
+
+[33mcommit be8fc476ee496757ac20b132e968c7a5c8e3c27c[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 19:19:26 2023 +0200
+
+    Add files via upload
+
+[33mcommit c1c52d70d0a880727a5eefed385cb63f097bdc51[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 19:13:51 2023 +0200
+
+    Update README.md
+
+[33mcommit 17c79f6b8f4f1c723d7c3c7c3e285c8b510f159d[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 19:13:31 2023 +0200
+
+    Add files via upload
+
+[33mcommit 282b2432df365417653ef6c2ca4433718c4e911b[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 19:13:14 2023 +0200
+
+    Delete Sem_04/Functions.png
+
+[33mcommit a42c8cecbff1ed1a90e384eb37d6146b31d44bcd[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 19:12:38 2023 +0200
+
+    Update README.md
+
+[33mcommit 481a8aa6b94c7d6fb9da2f337c39e9fc4293c237[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 19:11:52 2023 +0200
+
+    Add files via upload
+
+[33mcommit 4883a83b687b460652d13661cb121bdee373e5e2[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 19:10:10 2023 +0200
+
+    Update README.md
+
+[33mcommit 873a49fdb205692553ab33f027fdafaa7388d5af[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 19:08:24 2023 +0200
+
+    Delete Sem_06/PascalTriangle.gif
+
+[33mcommit cbb6e4c9921de09426ca1525e7340520d69c4b2f[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 19:08:16 2023 +0200
+
+    Delete Sem_06/IndicesStartFromZero.png
+
+[33mcommit 8d7f91e6b2d3241256a76c14713219aa3f198c16[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 19:08:01 2023 +0200
+
+    Delete Sem_06/Array.png
+
+[33mcommit 926b540f21a15e49d6963475cbcb38b9cc17ac55[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 19:07:21 2023 +0200
+
+    Add files via upload
+
+[33mcommit 9257ae060e88fd2b1ec3e8ea3a8582ce0b0d4ce3[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 19:03:49 2023 +0200
+
+    Update README.md
+
+[33mcommit 88dd529580d0b57b2192b672d304162a8d0f8be2[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 19:03:25 2023 +0200
+
+    Add files via upload
+
+[33mcommit 4e645b5769c2fdb26ddeb037b32401d2d28ca18d[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 19:02:56 2023 +0200
+
+    Delete Sem_08/BitwiseOperators.png
+
+[33mcommit 4464f4208228de24169df0f234c0668310b2ca63[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 19:02:04 2023 +0200
+
+    Update README.md
+
+[33mcommit e2907901556cf79fce2e7dd9310ec82de48b75db[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 19:00:29 2023 +0200
+
+    Add files via upload
+
+[33mcommit c1bbbfd1a5a7d672fb7d6ae27c6b489616bef669[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 18:59:52 2023 +0200
+
+    Delete Sem_07/PointerArithmetic.png
+
+[33mcommit 0ad9b5fe8d1e41ed79b16f9176d8aa49decf2a00[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 18:59:37 2023 +0200
+
+    Delete Sem_07/Pointer.png
+
+[33mcommit 5cb816cf8d580876214e435129ca4cc7c2a7163b[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 4 18:53:40 2023 +0200
+
+    Update README.md
+
+[33mcommit 117cd8075c5aded62de27092f38942fbf210b7ba[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Nov 22 16:20:23 2023 +0200
+
+    Add files via upload
+
+[33mcommit 35340f78d54ca12dfb08e415a6881d3b0d4c64da[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Nov 22 16:19:20 2023 +0200
+
+    Delete Sem_08 directory
+
+[33mcommit 778838f507d53b3aba80f0950daecf4ecb18dba1[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Nov 22 16:19:14 2023 +0200
+
+    Delete Sem_07 directory
+
+[33mcommit f1739652bd519e88ef551de223a80645cc033159[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Nov 22 16:19:07 2023 +0200
+
+    Delete Sem_06 directory
+
+[33mcommit be904b4b2d3dbcc9f08a965da5544672b3235229[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Nov 22 16:19:00 2023 +0200
+
+    Delete Sem_05 directory
+
+[33mcommit 7a835abc3d84b865ffc52cd48af1361ac731a625[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Nov 22 16:18:53 2023 +0200
+
+    Delete Sem_04 directory
+
+[33mcommit 1a747282d8fc5840cfa5cf53bef1c112ead87ab2[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Nov 22 16:04:35 2023 +0200
+
+    Add files via upload
+
+[33mcommit 1272bbd745b3795675a8ba4e8b76575df1135f37[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Nov 22 16:02:39 2023 +0200
+
+    Update README.md
+
+[33mcommit 4801ffd4a18d1056e504200ae603ad3162dfca4f[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Nov 22 15:59:46 2023 +0200
+
+    Add files via upload
+
+[33mcommit f97f35ae63f21f2f87f4fd65dcf5a609a1160c9c[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Nov 22 15:59:28 2023 +0200
+
+    Update README.md
+
+[33mcommit 560d77ce98be597af574ff7a583553dad3c0b16b[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 21 14:35:06 2023 +0200
+
+    Update README.md
+
+[33mcommit 2b98eac7c87e0c1f7533dd0fa9ebfe21f51f1af5[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 21 14:30:50 2023 +0200
+
+    Update README.md
+
+[33mcommit 974c0f684408e58c172d3e086d7a1fe2c24cfcf6[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 21 14:30:02 2023 +0200
+
+    Add files via upload
+
+[33mcommit 4f50c2ed178e6c8a0a39a715e2f713103d6dd7f8[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 21 00:11:35 2023 +0200
+
+    Update Task01.cpp
+
+[33mcommit 256eaeb20f2030a967987292f5d787faf4f27e13[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 21 00:10:21 2023 +0200
+
+    Update Task02.cpp
+
+[33mcommit 08b9c0e3f38e54b683b66aca67df28f462ff3be7[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 21 00:09:03 2023 +0200
+
+    Update Task03.cpp
+
+[33mcommit 20717960c4eafff38d95a93b33fef3cfa7153538[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 21 00:07:28 2023 +0200
+
+    Update Task05.cpp
+
+[33mcommit 16e51caeabd79fdc45bdf1a26b1d787a421757ab[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 21 00:07:12 2023 +0200
+
+    Update Task06.cpp
+
+[33mcommit 5c05ffa0d38d4398b37aa4feac9396457b838797[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 21 00:06:51 2023 +0200
+
+    Update Task07.cpp
+
+[33mcommit 638a883c4d374c318382090e80bd267c470104d4[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 21 00:06:20 2023 +0200
+
+    Update Task08.cpp
+
+[33mcommit e8ae0824fb5e5edf1c2916fa1780e6958204d796[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 21 00:05:50 2023 +0200
+
+    Update Task09.cpp
+
+[33mcommit afdccda3a94f05f48cb63724cc4c71e0904006f3[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 21 00:05:08 2023 +0200
+
+    Update Task12.cpp
+
+[33mcommit 23fb3002a78b2e3a5824a80771d3bcd0315f1bb1[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 21 00:03:27 2023 +0200
+
+    Update Task13.cpp
+
+[33mcommit 3b58e28b3beaf6cfb0ac603216979453c7891274[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 21 00:03:11 2023 +0200
+
+    Update Task13.cpp
+
+[33mcommit f542c0d173253ea21ff0d84eed459271b39950fd[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 21 00:02:13 2023 +0200
+
+    Update Task14.cpp
+
+[33mcommit 8ffd2c237afea50bf159cb84bffa4d64d232211b[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 20 23:59:26 2023 +0200
+
+    Add files via upload
+
+[33mcommit bd42fd3423889e501b4b44e34b43a88dadf8a2d7[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 7 19:02:11 2023 +0200
+
+    Delete Sem_05/functions.png
+
+[33mcommit e81bd6211b4a1ec2a819cf6c41c09ed0222c79c2[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 7 19:01:58 2023 +0200
+
+    Add files via upload
+
+[33mcommit 82b95975a399798d5a864d5979c2d5249365485d[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 7 18:50:50 2023 +0200
+
+    Update SortNumber.cpp
+
+[33mcommit 3bee581dc38a2a4d194fa13212fcea005325f607[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 7 18:48:17 2023 +0200
+
+    Add files via upload
+
+[33mcommit cf7df8ba6e8adab120d316f6aacc79485cfd2f2f[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 7 18:35:59 2023 +0200
+
+    Update README.md
+
+[33mcommit ee93ed7496cf57e6da2ee7601e973c2740e61ead[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Nov 5 23:48:47 2023 +0200
+
+    Update README.md
+
+[33mcommit 13e5c6219c3a82fa4202cc9ff61a8bd869c27416[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Nov 5 23:46:41 2023 +0200
+
+    Update README.md
+
+[33mcommit 10d4e6f14024ee3e4fe28c8c83fb42ca9790cbb9[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Nov 5 23:40:32 2023 +0200
+
+    Update README.md
+
+[33mcommit 5e4b2e7c2a3353ade815ef1f68aa1832712bcc03[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Nov 5 23:17:07 2023 +0200
+
+    Update README.md
+
+[33mcommit ec8a52275c8c15050194765a5af07b4f876932c0[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 31 20:34:01 2023 +0200
+
+    Update README.md
+
+[33mcommit 9eb7cf26d6709878af2eaf38bb748d0240112e47[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 31 20:33:28 2023 +0200
+
+    Add files via upload
+
+[33mcommit e1a0d15a4ef9a6df5bf2ab3b6afeb40343a83e69[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 24 15:41:50 2023 +0300
+
+    Add files via upload
+
+[33mcommit 97178290c39d627148e5fb549126ced256b26163[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 24 15:40:23 2023 +0300
+
+    Add files via upload
+
+[33mcommit b2ac7344ac8e207a57913741cb5e310cda5eaa8f[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 24 00:09:04 2023 +0300
+
+    Update README.md
+
+[33mcommit cf2da7ff49ef89e355dd81c45bd573c971996f29[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 23 18:59:39 2023 +0300
+
+    Delete Sem_03 directory
+
+[33mcommit 66c73a40cee7bec837bddfc2cfe85e7ea2f299dd[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 23 18:59:19 2023 +0300
+
+    Add files via upload
+
+[33mcommit 0927a9b3ceff288b1473aa8e98caf2069134c070[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 23 18:56:57 2023 +0300
+
+    Add files via upload
+
+[33mcommit e128a2a26c124d767277a931d9535545b10fe019[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 23 18:56:39 2023 +0300
+
+    Delete Sem_01,02 directory
+
+[33mcommit 7dc25dd7fd4e5bbfac2e400c68c6dc5c057339e9[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 23 18:55:25 2023 +0300
+
+    Update README.md
+
+[33mcommit c0a468c6835818397cde51966864933b9f8a86a7[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 17 20:53:46 2023 +0300
+
+    Update and rename example2_gcd_naive.cpp to gcd_naive.cpp
+
+[33mcommit 101b855dce9143c61624c5d1fdac1803d431ef92[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 17 20:53:21 2023 +0300
+
+    Update README.md
+
+[33mcommit 96c6f9f67d01db368661b2f32634174aa3373c8c[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 17 20:39:11 2023 +0300
+
+    Update README.md
+
+[33mcommit 5ca15161df6d750a686b8400c1708fcc8c28c15d[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 17 20:35:41 2023 +0300
+
+    Add files via upload
+
+[33mcommit 68f61676628b25235772d12baf3d614e65a9be80[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 17 20:34:59 2023 +0300
+
+    Update and rename Task01.cpp to Task01_gradeAsText.cpp
+
+[33mcommit ef7e968518c18b491c29c1e086d579cc6d16e614[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 17 20:32:56 2023 +0300
+
+    Update README.md
+
+[33mcommit 0edb88c8e48671dc37cfe3c8eaa04e0f94439370[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 17 20:29:42 2023 +0300
+
+    Add files via upload
+
+[33mcommit f59ea7358df91a05da6ed3c9d6196de5e06b399a[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Oct 11 14:26:17 2023 +0300
+
+    Update README.md
+
+[33mcommit d6790094931fac995334357cc76b7a04d51cf0dd[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 10 14:54:18 2023 +0300
+
+    Update README.md
+
+[33mcommit 381ab7b45f2ba3662cdd443dd20f8b30afe4d0ec[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 10 14:53:14 2023 +0300
+
+    Delete Sem_01 directory
+
+[33mcommit bdcfafaf77b5fe4f9e6619c4363891ced366d84d[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 10 14:53:05 2023 +0300
+
+    Add files via upload
+
+[33mcommit 45a72c5339a46f42a68c6cbcc5d972545f69e3c8[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 10 14:48:48 2023 +0300
+
+    Add files via upload
+
+[33mcommit fef6790378575ec60d8896a746014240c1618b65[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 10 14:46:30 2023 +0300
+
+    Update README.md
+
+[33mcommit ff9ab7213e3e1f176c4a2821da0c23665224b1b8[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Oct 4 12:59:03 2023 +0300
+
+    Update README.md
+
+[33mcommit 5de67e35d9a45e9f98f2cf8449c2bc95662afae3[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 3 15:28:37 2023 +0300
+
+    Update README.md
+
+[33mcommit 4777c539900deff73829c33e60f3904665b8bcd0[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 3 15:27:37 2023 +0300
+
+    Update README.md
+
+[33mcommit cce0dd410f46928f96389d09f1a6ccd64178fcbb[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 3 15:26:46 2023 +0300
+
+    Update README.md
+
+[33mcommit 15827ad01fb78d9de68d3c05830266f5e5e871d2[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 3 14:32:28 2023 +0300
+
+    Update README.md
+
+[33mcommit 18b9aab13b03b2dfe6cab03024f39efa14150b1c[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 3 14:29:59 2023 +0300
+
+    Create README.md
+
+[33mcommit a8eacc153b7f30ccc1c237d415807afbb3e462a2[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 2 20:25:31 2023 +0300
+
+    Update README.md
+
+[33mcommit 3c0d1c1a3f1329e554ba1b2908e0fd50414a388c[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 2 20:24:00 2023 +0300
+
+    Create README.md
+
+[33mcommit 94459f6bca1a582ea81b75970ad9cdcbff3bd147[m
+Author: Maria Grozdeva <mggrozdeva@gmail.com>
+Date:   Mon Oct 2 18:57:44 2023 +0300
+
+    empty repo
+
+[33mcommit 8276f4e4fd800859b7cbe6e3c24144736a45384f[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Aug 30 17:19:46 2023 +0300
+
+    Update README.md
+
+[33mcommit 5f697364afa78d04551b366aac66d2f1ca6187a4[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Jun 10 10:12:55 2023 +0300
+
+    Update README.md
+
+[33mcommit a1f05ca0a65ab1fbad93537f7bd7d4f7e98e93a8[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue May 2 19:09:34 2023 +0300
+
+    Tower of Hanoi
+
+[33mcommit 3f33f3ad567b1e5c07e5fe6495b6f30b99ca6ecb[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue May 2 18:57:51 2023 +0300
+
+    Towers of Hanoi
+
+[33mcommit 00087778cbe01610b15f07a007cde087f1b623a2[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue May 2 18:56:49 2023 +0300
+
+    Add files via upload
+
+[33mcommit 2e184a562a1aabcce32dbb0f9ab8b10d504534f8[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Jan 20 20:26:00 2023 +0200
+
+    Update README.md
+
+[33mcommit 95360f9db251a291bac1079e79877cce5b291221[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Jan 20 20:18:14 2023 +0200
+
+    Update README.md
+
+[33mcommit 79b9a96e0af6b8681f8561fc6ebbb2363789ccc7[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Jan 20 20:17:10 2023 +0200
+
+    Add files via upload
+
+[33mcommit d15cb0b07a9f44d479f593224364077e78681aa8[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Jan 20 20:16:05 2023 +0200
+
+    Update README.md
+
+[33mcommit 186c22e1ef5449f8cf2543c8b7fda0191d1170e6[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Jan 20 20:13:03 2023 +0200
+
+    Create README.md
+
+[33mcommit 0fbcc70dc1c66c6648769ea49838542398e5b01f[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 16 12:37:00 2023 +0200
+
+    Delete Consultation directory
+
+[33mcommit 0e1373909be7a48230173896377612137586009a[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 16 12:36:52 2023 +0200
+
+    Delete Inf K1 directory
+
+[33mcommit 09ddcc202718a318fe3beac1695bb15279ff1304[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 16 12:36:37 2023 +0200
+
+    Create README.md
+
+[33mcommit 7451fd7f850ee484a2b4563b1442afa5cee2b6b9[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 16 12:36:03 2023 +0200
+
+    Add files via upload
+
+[33mcommit 699494b46fb185671360a46fbfe38f9aae99616c[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Jan 13 21:51:43 2023 +0200
+
+    Delete Cons directory
+
+[33mcommit 9817a183f58aed34d829dead0e66b0fd0bf5c98a[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Jan 13 21:51:32 2023 +0200
+
+    Add files via upload
+
+[33mcommit d9915f69be2811eed73c30fc2cba84d9128a6a48[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Jan 13 21:51:04 2023 +0200
+
+    Rename Cons/README.md to Consultation/README.md
+
+[33mcommit 8c7a8d8dd3dd0586e0450095cbea207e7ec82977[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Jan 13 21:50:23 2023 +0200
+
+    Add files via upload
+
+[33mcommit 7770ec5e739f1cff5192831a61936f7109f98eee[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Jan 13 21:49:49 2023 +0200
+
+    Create README.md
+
+[33mcommit 6c102e4acbbf629ccf45df8c9e2856e123e62ac5[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Jan 12 19:11:18 2023 +0200
+
+    Update README.md
+
+[33mcommit 1c686dea3a2d7615be10f04bf39c3046a4368494[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Jan 12 19:09:55 2023 +0200
+
+    Add files via upload
+
+[33mcommit 8f0005988dda244a78ea046fa54a63c790fea4f2[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Jan 12 19:08:07 2023 +0200
+
+    Create README.md
+
+[33mcommit fbe1dc668a37ce90f2a4789fd0cbcb8ee7475cc2[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Jan 12 02:33:54 2023 +0200
+
+    Update README.md
+
+[33mcommit 93001864ad508a7bb5f94aec7f3b44756998877e[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 9 12:19:30 2023 +0200
+
+    Add files via upload
+
+[33mcommit e0dec32c40d8aec7118c37e1ebcff5d433c9d604[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 9 12:18:34 2023 +0200
+
+    Update README.md
+
+[33mcommit 2c5f64c9085c0eeb04044f0978f724148caf7d3d[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 9 12:17:28 2023 +0200
+
+    Update README.md
+
+[33mcommit 0f23115e7baf00f8fe301dfb670011c97150729a[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 9 12:17:04 2023 +0200
+
+    Create README.md
+
+[33mcommit a4b6844730c0ea9dcb5aef59bc8cabc957deca21[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 20 16:23:11 2022 +0200
+
+    Update README.md
+
+[33mcommit 1afbdb07b2a5b71e8ea92ddd206096c2be674c20[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 20 16:22:55 2022 +0200
+
+    Update README.md
+
+[33mcommit af3ca9f5c360a657b30196582e1e13be4f64245a[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 20 16:17:58 2022 +0200
+
+    Update README.md
+
+[33mcommit 40489c135a7e16a2f19e7a336ed1ab126b7a4c16[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 20 16:17:01 2022 +0200
+
+    Add files via upload
+
+[33mcommit 555c67dd18455a94b1e271f27bd17bda690399ad[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 20 16:16:06 2022 +0200
+
+    Create README.md
+
+[33mcommit dc7960c7022131b68f30562f86c226941cde3116[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 20 00:42:25 2022 +0200
+
+    Update README.md
+
+[33mcommit 5d94237afef0c8f792c88b6de026d6e6bb6c1543[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 13 16:07:00 2022 +0200
+
+    Update README.md
+
+[33mcommit 281f617c64995d0eb387cb5e2ae1bd72c6ee153c[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 13 16:04:38 2022 +0200
+
+    Add files via upload
+
+[33mcommit 8e7af9e90c7930fe150d553843d03c27716bc35f[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 13 16:01:01 2022 +0200
+
+    Create README.md
+
+[33mcommit 027b753e8810b5d057d0aadb84f10c076a4f083c[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 12 21:57:41 2022 +0200
+
+    Update README.md
+
+[33mcommit 98d6ccd7b1c5dbeafabb757b04014b3e8c845322[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 6 15:34:12 2022 +0200
+
+    Update README.md
+
+[33mcommit 0cb7dd99dc7126a114633f4cd61b702c16d0165d[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 6 15:32:34 2022 +0200
+
+    Add files via upload
+
+[33mcommit 62fe6b3741ea9f86071ddd50e8ddf914ce227e5a[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 6 15:31:36 2022 +0200
+
+    Create README.md
+
+[33mcommit 68e271a15a074c604c4aad2903f07b281735170d[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 6 15:27:13 2022 +0200
+
+    Add files via upload
+
+[33mcommit 6b444f7218ce2245cef6447a66cb63786ba92ac3[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 6 15:25:55 2022 +0200
+
+    Delete NumericSystemsConverter.cpp
+
+[33mcommit 832efad6ad93f5757db3486c217cdf2c53dc681c[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 6 15:25:45 2022 +0200
+
+    Delete DecimalToBinary.cpp
+
+[33mcommit 628e96dcd97090e4792c7c008fe4002e1bfd6b2c[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 6 15:25:36 2022 +0200
+
+    Delete BinaryToDecimal.cpp
+
+[33mcommit 717866d8642490ae62ab52ed9f02b8330d26a18b[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 5 18:22:25 2022 +0200
+
+    Update README.md
+
+[33mcommit b87a860e155d6aab673067bfeb86a78197064bbc[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 5 17:53:47 2022 +0200
+
+    Update README.md
+
+[33mcommit a16710c6bd941517791cc0106ad04d8655b137b0[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 5 17:37:49 2022 +0200
+
+    Update README.md
+
+[33mcommit 43c75cbdae756181ed3efe0c5cbe0250e2649bf6[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 5 17:21:03 2022 +0200
+
+    Update README.md
+
+[33mcommit 1a8c1c262a2495b3b441f1e95dd74a10da15e42a[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Dec 3 01:24:31 2022 +0200
+
+    Add files via upload
+
+[33mcommit 536866d629450a9148f9d0f96b9aab8532fbc8d1[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Dec 3 00:54:55 2022 +0200
+
+    Add files via upload
+
+[33mcommit dd07615c067142d73b872a2da9201b008883923f[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Dec 3 00:48:30 2022 +0200
+
+    Update README.md
+
+[33mcommit 0ef8a8d7d92701864a568f54ab74a54730e51b73[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Dec 3 00:46:38 2022 +0200
+
+    Create README.md
+
+[33mcommit 66d45eac1a8b3d1cc21bc9f06689a8cb0a77bce3[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Nov 25 15:03:17 2022 +0200
+
+    Update README.md
+
+[33mcommit 72efbdb6d79e3ee4cc5a3d493ea089d4eae7a878[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 22 20:50:13 2022 +0200
+
+    Update README.md
+
+[33mcommit dad948a905af1a9a56d74d1cd6ab884e8ba49ef9[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 22 20:45:11 2022 +0200
+
+    Update NumericSystemsConverter.cpp
+
+[33mcommit a7efaa0b36e6885379dfa5aaf5950d74b95be32b[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 22 19:11:25 2022 +0200
+
+    Update README.md
+
+[33mcommit fd38143d2647f6f4e0075a58c0744b125e98d05a[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 22 19:07:12 2022 +0200
+
+    Add files via upload
+
+[33mcommit 840f44373f53733fc62992a614b3100023c74afc[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 22 19:05:50 2022 +0200
+
+    Update README.md
+
+[33mcommit 235ae6b506b1dd4417676e83e3db1e8a397c0545[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 22 19:02:56 2022 +0200
+
+    Update README.md
+
+[33mcommit 553e70c309710764ccd3b982d76ad7ba3e491a3d[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 22 19:02:12 2022 +0200
+
+    Create README.md
+
+[33mcommit b8bc58306c4c6a2980d96d23e411f23d60c53626[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 22 19:00:02 2022 +0200
+
+    Add files via upload
+
+[33mcommit ced2eebe47d59647ba54627436aad2e90cbb36cb[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 21 13:29:06 2022 +0200
+
+    Update Task02_shortestIncreasing.cpp
+
+[33mcommit 8bb44ec2100866c23a9d5ca324dd3de7dc42e958[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 15 15:26:16 2022 +0200
+
+    Add files via upload
+
+[33mcommit 9164fb368e0cd3f81de1bc6f4da77a30eb66dbde[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 15 15:25:41 2022 +0200
+
+    Create README.md
+
+[33mcommit 581d987041767f3b55db932205aebc132a3735fe[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 15 15:25:07 2022 +0200
+
+    Update README.md
+
+[33mcommit d95ffb12907f74b34088bc0038e6be0d9906c068[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 14 22:34:20 2022 +0200
+
+    Update README.md
+
+[33mcommit 667071e02110ffb82d44ecbbbb5b2f61aacb21e9[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 14 22:31:48 2022 +0200
+
+    Update README.md
+
+[33mcommit 6185bdd8ac2040a825d7ce22e5476dff9f481842[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 14 22:31:13 2022 +0200
+
+    Update README.md
+
+[33mcommit acd5579300a4b4fa7393b25c2942c2e55ff72b08[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 14 22:30:03 2022 +0200
+
+    Update README.md
+
+[33mcommit 81377ceb9e35ba85c6875bf7751b23cef338de54[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 14 22:29:30 2022 +0200
+
+    Update README.md
+
+[33mcommit 676907734f09ca96328fb315f0a28cb995395247[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 14 22:28:47 2022 +0200
+
+    Update README.md
+
+[33mcommit 0aa1294624f2b1a6af78acd79cb03c321cc072c3[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Nov 11 16:54:07 2022 +0200
+
+    Add files via upload
+
+[33mcommit 5bbc808b0d90a6b4a5ffacec31802f3ce7ced0e0[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Nov 11 16:53:34 2022 +0200
+
+    Add files via upload
+
+[33mcommit 429c99f6d5e11f6d72358c172e701d889aa43cee[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 8 15:22:12 2022 +0200
+
+    Create README.md
+
+[33mcommit 57cda1a57d2a789ab437af1665fa11ca0b3878cb[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 8 15:21:06 2022 +0200
+
+    Update README.md
+
+[33mcommit 3eb80813d46e8089e4c8d829505fd5eedff1b5c7[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 8 15:20:36 2022 +0200
+
+    Update README.md
+
+[33mcommit 665859b717ac1a0dba4008f7029313e968cfa0ec[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 8 15:19:58 2022 +0200
+
+    Update README.md
+
+[33mcommit 9732615e6e96fb0b668715ea061d02301ad16804[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 8 15:18:21 2022 +0200
+
+    Add files via upload
+
+[33mcommit 47e8f0518106e42162b142c66916df2c63e383b0[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 8 01:15:50 2022 +0200
+
+    Added solutions for K1
+
+[33mcommit 32ef8d074696467c85aa46a615d07012100fba6c[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 8 00:49:16 2022 +0200
+
+    Add files via upload
+
+[33mcommit f8e274c19769c976a8422d0e2eb334734f4551af[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 7 23:18:24 2022 +0200
+
+    Add files via upload
+
+[33mcommit 780408447f52b216a12f1846f7d57e91bd401f26[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 7 23:16:51 2022 +0200
+
+    Update README.md
+
+[33mcommit ebd35dcdea7065a382192320cd5e41466994f8a8[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Oct 30 17:53:55 2022 +0200
+
+    Add files via upload
+
+[33mcommit 95f1e0148f208baa79a04946155fc3a78bc22312[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Oct 30 17:49:58 2022 +0200
+
+    Add files via upload
+
+[33mcommit aebdbc1b5c6de81d60bcbf563f80d24f5339a1b2[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Oct 30 17:43:29 2022 +0200
+
+    Add files via upload
+
+[33mcommit e733a960e776ba982bf1a8fb30a13b151944ab4a[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Oct 30 17:41:11 2022 +0200
+
+    Add files via upload
+
+[33mcommit fc3bbc1a194126a010e5cc1309b3d62dbdb1fcc3[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 25 22:57:44 2022 +0300
+
+    Rename Example01_with functions.cpp to Example01_with-functions.cpp
+
+[33mcommit 708a60998b17963b90607b5b60f1fb871f0899c6[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 25 22:57:33 2022 +0300
+
+    Rename Example01_no functions.cpp to Example01_no-functions.cpp
+
+[33mcommit 6415c7ea8ad91655cb1cbadb491d491740124cb5[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 25 20:05:05 2022 +0300
+
+    Update README.md
+
+[33mcommit 06e82610675d9e3f3fbd555b68db7bf266fd9ad0[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 25 20:04:11 2022 +0300
+
+    Update README.md
+
+[33mcommit f064327f11dcbad5077f38c42ced0f1e4c145fe1[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 25 20:00:23 2022 +0300
+
+    Add files via upload
+
+[33mcommit 9bfab49759445b69878955bd4bfc278ad6b76819[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 25 19:41:59 2022 +0300
+
+    Update README.md
+
+[33mcommit 6767c40de12be050d301aa280a2625cbc9be96d1[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 25 19:40:05 2022 +0300
+
+    Create README.md
+
+[33mcommit dddd477fd2225847b1135372d2f3107d4881753e[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 25 19:38:04 2022 +0300
+
+    Add files via upload
+
+[33mcommit f99277b448f301d1b1dd1c4bb894950ec97d2770[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 25 19:36:01 2022 +0300
+
+    Add files via upload
+
+[33mcommit 8e089d1a73176eec3f6d61b6afcefc32b501a624[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 24 22:49:39 2022 +0300
+
+    Update README.md
+
+[33mcommit ad7492d3af1b64f5839b5eca7b9b77d521d78f73[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 24 22:32:45 2022 +0300
+
+    Update README.md
+
+[33mcommit a2958c1fa4f446e11cc021763a3fd231421b9ac0[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 24 22:24:48 2022 +0300
+
+    Update README.md
+
+[33mcommit d467ca28395b8691570d32e0788a61e461ff53cc[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 24 22:14:32 2022 +0300
+
+    Update README.md
+
+[33mcommit 6eaec8be3bef2e99c1a771e696141c90a95104cd[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 22 17:00:25 2022 +0300
+
+    Rename drawings.txt to Drawings.txt
+
+[33mcommit 35a4421ddb11e9f3e348275e613cd8128e910c9b[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 22 16:57:49 2022 +0300
+
+    Delete Task12.cpp
+
+[33mcommit 486790838895e975fcf8e500bffe8d2df67b8952[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 22 16:57:42 2022 +0300
+
+    Delete Task10.cpp
+
+[33mcommit 4af7547d46bc82424f7b5a83a15cdfd74c1e2d5a[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 22 16:57:31 2022 +0300
+
+    Add files via upload
+
+[33mcommit b99424771046fc4dcada538dfba5641bd1af8fee[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 22 16:42:38 2022 +0300
+
+    Update README.md
+
+[33mcommit 0c0258ce44306745f0778693f5c6aa2232667bde[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 22 16:38:58 2022 +0300
+
+    Update README.md
+
+[33mcommit 152e8be234779ced61939571d7622031c813704f[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 22 16:30:21 2022 +0300
+
+    Update README.md
+
+[33mcommit cff11aeeb35ce1ae8c56658430745ce2f40daf6d[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 22 16:21:36 2022 +0300
+
+    Update README.md
+
+[33mcommit 5b797b119821d40fdaa918c5d24d6404ebf18526[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 22 16:04:04 2022 +0300
+
+    Add files via upload
+
+[33mcommit 7eb032a1f828c0a9ff959e7040de45489f06e88c[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 22 15:59:01 2022 +0300
+
+    Update README.md
+
+[33mcommit e991aa216c9891d7c4a65ee70762af87463d50dc[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 22 15:57:49 2022 +0300
+
+    Create README.md
+
+[33mcommit 6fc8b8089965bb50932d1d6ecf944fda2d6efac6[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Oct 20 20:54:36 2022 +0300
+
+    Update README.md
+
+[33mcommit 305b2c0ef8981cf814877623fe74b5c9a4f2d5e3[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Oct 20 20:53:01 2022 +0300
+
+    Update README.md
+
+[33mcommit 7f59d67abc40aaa0c904fd112df7ba2394089466[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Oct 20 20:47:18 2022 +0300
+
+    Add files via upload
+
+[33mcommit a54cf6a951cbcafd8efad22df1356ac0e5cd2278[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Oct 20 20:36:53 2022 +0300
+
+    Add files via upload
+
+[33mcommit e4d877f121b65a203a4027ae652090c67d7cbab4[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Oct 20 20:33:54 2022 +0300
+
+    Update README.md
+
+[33mcommit 02661833cd137fba91389a807bd557d73faefeb2[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Oct 20 20:32:34 2022 +0300
+
+    Update README.md
+
+[33mcommit 0e271cd7c90a1fafb14b0d32d3316bfe579837ad[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Oct 20 20:31:17 2022 +0300
+
+    Update README.md
+
+[33mcommit c5926a0ad868e82649651756a6640eb0b3b6482e[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Oct 20 20:30:20 2022 +0300
+
+    Update README.md
+
+[33mcommit a271f5e502ec5ef2257fef74b09e3d2de2a4f6c9[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Oct 20 20:18:20 2022 +0300
+
+    Update README.md
+
+[33mcommit 60c0a0776afd31de27fb1f94c0ab1d0ed25cc7dd[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Oct 20 20:17:40 2022 +0300
+
+    Update README.md
+
+[33mcommit 62b62443ae6917d4d1767e571750bfeebac1936a[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Oct 20 20:16:46 2022 +0300
+
+    Update README.md
+
+[33mcommit 158b865fe47538824669ce3dfd568e35c075af3a[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Oct 20 20:15:22 2022 +0300
+
+    Update README.md
+
+[33mcommit d066383e2af818dc823b42d87139ecd79a66470c[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Oct 20 20:14:19 2022 +0300
+
+    Update README.md
+
+[33mcommit 670863ea8ab6c269a4fe4d76a9fada67491e5691[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 17 19:02:43 2022 +0300
+
+    Update README.md
+
+[33mcommit 8213859cf7cd450b8383bdff46075c3851e60ceb[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 15 07:58:00 2022 +0300
+
+    Update README.md
+
+[33mcommit c3cf800c0adcc5d6eda9437bc4ac1e503ebeeb2c[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Oct 14 21:42:58 2022 +0300
+
+    Add files via upload
+
+[33mcommit ff4cd06e1cafa89de4236ce035f19ffab7ed8160[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Oct 14 21:38:03 2022 +0300
+
+    Update README.md
+
+[33mcommit 4d8ebec364d4216f289ea796e15487610cb14fb6[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Oct 14 18:21:06 2022 +0300
+
+    Update README.md
+
+[33mcommit 358a3241fbac7657ba3399614f1e9a09b40db5c6[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Oct 14 18:19:05 2022 +0300
+
+    Add files via upload
+
+[33mcommit 5478c70ec768557cd20ac7a9964f3e054ab04df8[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Oct 14 18:17:33 2022 +0300
+
+    Update README.md
+
+[33mcommit 9b10c56c0f8b2ce10aca84648fb439a3f8860687[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Oct 14 18:13:47 2022 +0300
+
+    Create README.md
+
+[33mcommit 0c27d0d9dbdc5f3f10f8fabe41249d0e55a03637[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Oct 14 18:12:21 2022 +0300
+
+    Update README.md
+
+[33mcommit 013c7f392b49465d215b6382c770a23f8e5b838f[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Oct 14 18:10:55 2022 +0300
+
+    Update README.md
+
+[33mcommit a9b9687cf28d6e97764ef29fb66295cc78095b27[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Oct 14 18:08:19 2022 +0300
+
+    Add files via upload
+
+[33mcommit 697e73c842e85618e662bc2e509b81298110a574[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Oct 14 00:26:27 2022 +0300
+
+    Update README.md
+
+[33mcommit 38b66acda6292139150ad17c8e6960cd43f39c7d[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Oct 13 23:47:30 2022 +0300
+
+    Update README.md
+
+[33mcommit 471da581e34aab411d2bde2e6cb5a8d534cdbd1a[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Oct 13 19:57:02 2022 +0300
+
+    Update README.md
+
+[33mcommit 14dfda2ef3a66d3c346e29e432ef7e594615ff34[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Oct 13 19:44:17 2022 +0300
+
+    Update README.md
+
+[33mcommit 2595b65c23e48b1b9ebed1d9847f499a4a318221[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 8 00:27:18 2022 +0300
+
+    Update README.md
+
+[33mcommit 83a38a13a448da590f60abd8df4d74c8fe392dd7[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Oct 7 22:36:15 2022 +0300
+
+    Update README.md
+
+[33mcommit 397154888a8558a5868dbd7fa492eba6aa49f0d0[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Oct 7 22:35:52 2022 +0300
+
+    Update README.md
+
+[33mcommit 0ed43c95ee35b4eab4f60129a4d76dbfce10785e[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Oct 7 22:35:09 2022 +0300
+
+    Update README.md
+
+[33mcommit 7d97ca7254d6f82000c92b7ac6956f05613035e5[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Oct 7 22:31:19 2022 +0300
+
+    Update README.md
+
+[33mcommit fcf33edb91488bed59adc9be351beb24a6073711[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Oct 7 20:51:41 2022 +0300
+
+    Create README.md
+
+[33mcommit 70ec12df94ee8998dd1452e7d349335b8b0617ea[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Oct 7 15:01:55 2022 +0300
+
+    Create README.md
+
+[33mcommit 174fd8da59d1694152f590e4e7f931c098ddcfec[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 4 00:01:16 2022 +0300
+
+    Delete README.md
+
+[33mcommit 400af19ca74b044941fbcd201a35204bec993ebb[m
+Author: Maria Grozdeva <mggrozdeva@gmail.com>
+Date:   Tue Oct 4 00:00:34 2022 +0300
+
+    initial commit
+
+[33mcommit 433aed2c761ecf75ee140265ad0906361c6b2abb[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Aug 26 16:22:52 2022 +0300
+
+    Add files via upload
+
+[33mcommit 2cdeb4e123a0a2c67dcde1e446a82533e8912a60[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Aug 26 15:56:14 2022 +0300
+
+    Update README.md
+
+[33mcommit 8a3704b8dc1eb7fd9e1fa0f78129190e42e94fea[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Aug 26 15:55:35 2022 +0300
+
+    Add files via upload
+
+[33mcommit 1de11c6be8bb4c78f5b2bd19d0e23330f8f2a29b[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Aug 26 15:52:31 2022 +0300
+
+    Update README.md
+
+[33mcommit f86230e0ac648738e26f3cbef171b641a0e44902[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Aug 26 15:52:02 2022 +0300
+
+    Create README.md
+
+[33mcommit 1d4cb18243830cac4347e41c298a803056e8932f[m
+Author: Maria Grozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Aug 26 15:50:23 2022 +0300
+
+    Add files via upload
+
+[33mcommit df3293fbb3185c9d9a69013396c08e8ab56ca089[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 17 22:32:27 2022 +0200
+
+    Update README.md
+
+[33mcommit a61975a0b9b12f03c4f6a6118526f14d8b0d879d[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 17 22:31:23 2022 +0200
+
+    Update Higher-OrderFunctions.cpp
+
+[33mcommit 1478d03c5c312c0a00ee8c464df1801af8c8ed2b[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 17 18:47:42 2022 +0200
+
+    Update README.md
+
+[33mcommit f8b0ac4289fb7895163bc6949eee2cb6a9872f49[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 17 18:46:09 2022 +0200
+
+    Add files via upload
+
+[33mcommit b6ef740fdbdb787abd8f263b70bc64e59037806d[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 17 18:45:40 2022 +0200
+
+    Create README.md
+
+[33mcommit 18aa3b05c2b6be9ea5935d02ada1d0355949b432[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 17 00:25:57 2022 +0200
+
+    Add files via upload
+
+[33mcommit 41184a86ca1a16906b6160b2122611d144463724[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 17 00:25:19 2022 +0200
+
+    Rename Task04.cpp to Task05.cpp
+
+[33mcommit 3ed1db242cb1cbb517e0ff5009d90c5d734971f2[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 17 00:25:09 2022 +0200
+
+    Rename Task05.cpp to Task06.cpp
+
+[33mcommit fdee7f97f1103c0f52dbdd0f4b007d7796af54ce[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 17 00:24:59 2022 +0200
+
+    Rename Task06.cpp to Task07.cpp
+
+[33mcommit 5e10a57c98e39cfc8655ad64750a07808687edbf[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 17 00:24:49 2022 +0200
+
+    Rename Task07.cpp to Task08.cpp
+
+[33mcommit bbe487d72cad442fd2e40f0413417a5630975b76[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 17 00:24:39 2022 +0200
+
+    Rename Task08.cpp to Task09.cpp
+
+[33mcommit 36f6a0c7f3e77a5f962c8a85083d6dcce78dcc4e[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 17 00:24:00 2022 +0200
+
+    Update README.md
+
+[33mcommit c3c1054638c5649fec375b3561260a55cd254f1b[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Jan 14 20:47:13 2022 +0200
+
+    Update Task02.cpp
+
+[33mcommit 82230b73843be9aaf71fbb81b8bb6f93eb5381fe[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Jan 13 22:27:23 2022 +0200
+
+    Update Task08.cpp
+
+[33mcommit e4a8ff297a1cea0521e53e8523f00faf6b6be23e[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Jan 13 22:19:31 2022 +0200
+
+    Update Task04.cpp
+
+[33mcommit 5116946d946530d67b531819f738541047907840[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Jan 13 22:18:20 2022 +0200
+
+    Update Task08.cpp
+
+[33mcommit 72dda991d29ed39748a2478e21829c1294f4f206[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Jan 13 22:16:28 2022 +0200
+
+    Update Task04.cpp
+
+[33mcommit 8844585ee5f8efb6a6445243dfdaa1119b7b0a7f[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Jan 13 22:12:48 2022 +0200
+
+    Update Task08.cpp
+
+[33mcommit c40506a9a27d983f7756f3612b9f4fb671643a21[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Jan 13 22:11:51 2022 +0200
+
+    Update Task04.cpp
+
+[33mcommit 333899ffd531a3162f700f238dc42a7969ceae2d[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Jan 13 22:03:22 2022 +0200
+
+    Delete task08.cpp
+
+[33mcommit 8f6005ebc018166b6f8febd622c04248c9917f3f[m
+Merge: 952d97a 431a4df
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Jan 13 15:02:34 2022 -0500
+
+    Merge pull request #15 from dkolev27/main
+    
+    Add files via upload
+
+[33mcommit 431a4df0813517c667e5d5827ccf882daf75e579[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Thu Jan 13 20:32:35 2022 +0200
+
+    Add files via upload
+
+[33mcommit c19cc8d235204a898ad797a75abe1d70fd014605[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Thu Jan 13 12:55:28 2022 +0200
+
+    Add files via upload
+
+[33mcommit 952d97aa80208ae0ccf3ed763cca72c2a996a0f5[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Jan 12 13:57:25 2022 +0200
+
+    Update Task07.cpp
+
+[33mcommit c051619569616c7cebfd8658d9f46b90f44f1474[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Jan 12 13:35:34 2022 +0200
+
+    Delete Task14.cpp
+
+[33mcommit 6dee4d1082fb35ebac25607f5216becc483e34cb[m
+Merge: 3a49a68 92bfadb
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Jan 12 06:35:18 2022 -0500
+
+    Merge pull request #14 from dkolev27/main
+    
+    Add files via upload
+
+[33mcommit 92bfadb0b6be814a67adee6a0a48ed55ca2f0bdc[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Wed Jan 12 13:21:35 2022 +0200
+
+    Add files via upload
+    
+    Task07
+
+[33mcommit 66ec02bd8e704df7ed0106547dc35cef5a01e91d[m
+Merge: 6041574 3a49a68
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Wed Jan 12 13:20:59 2022 +0200
+
+    Merge branch 'MariaGrozdeva:main' into main
+
+[33mcommit 3a49a68a57f5f32bd57f81c8f37d1dedf28a1f31[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Jan 11 17:52:07 2022 -0500
+
+    Add files via upload
+
+[33mcommit f58907c276a1315b4411bd20dd111dfeb0319cf5[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Jan 11 23:46:03 2022 +0200
+
+    Update README.md
+
+[33mcommit 1dfab8a1e62c524e85f5155d640ee34e3a3ecbd9[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 10 18:08:14 2022 -0500
+
+    Add files via upload
+
+[33mcommit 7263a5cbcde35678f31bd836983f299418ff885d[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 10 17:53:31 2022 -0500
+
+    Add files via upload
+
+[33mcommit b29e30a644bfd1c81b6ecb4b5de98770b5cab226[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Jan 11 00:28:02 2022 +0200
+
+    Update README.md
+
+[33mcommit adb8cd1b55b3b8d0af4b51de8076d828089aaa23[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Jan 11 00:24:12 2022 +0200
+
+    Update Task01.cpp
+
+[33mcommit 8078d760b9e9b3884c4f74cce901c7f829645d31[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 10 17:23:38 2022 -0500
+
+    Add files via upload
+
+[33mcommit a0a167a43849d92812a4816b2772c4816018e888[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Jan 11 00:21:27 2022 +0200
+
+    Create README.md
+
+[33mcommit 60415748c3fc4bb40ba8c7cbba12ab72f7c48dfa[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Mon Jan 10 07:28:17 2022 +0200
+
+    Add files via upload
+
+[33mcommit 05461ef61db3d29c2ef1e18750d9f9f4652042c5[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Jan 4 18:16:08 2022 +0200
+
+    Add files via upload
+
+[33mcommit 06676ebabaedefd481c24e3f8e11b4ee34d3d082[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Jan 4 18:12:00 2022 +0200
+
+    Update README.md
+
+[33mcommit 806bb54a608d1b45d664316814057880f6279423[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Jan 4 18:11:31 2022 +0200
+
+    Update README.md
+
+[33mcommit c1baddc88b6fd99ee3d32b88e8c2a20eaf7f6d34[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 3 18:57:16 2022 +0200
+
+    Update Task10.cpp
+
+[33mcommit 13ed5ec3588b0a34afeff05d40dbe5f6eb7e3476[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 3 18:55:48 2022 +0200
+
+    Update Task11.cpp
+
+[33mcommit d2c74fe069098b8fe10709a1be38e7e1ed25cbe2[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 3 18:51:34 2022 +0200
+
+    Update Task08.cpp
+
+[33mcommit 3b403a4347846649376e5d7c5875944701182cdb[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 3 18:50:44 2022 +0200
+
+    Update Task08.cpp
+
+[33mcommit 1e4682491577cc547ab070f7979877835ad4f776[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 3 18:50:06 2022 +0200
+
+    Update Task08.cpp
+
+[33mcommit 95dbffe3f45a6fa678bec5d13eb092652511d1a9[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 3 18:40:45 2022 +0200
+
+    Update Task10.cpp
+
+[33mcommit acdafd7efc301466973772aa8462060ec5b46541[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 3 18:39:56 2022 +0200
+
+    Update Task11.cpp
+
+[33mcommit 9f25412ca5f54669117d24c6d8ca66de4a45ffa3[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 3 18:38:14 2022 +0200
+
+    Update Task09.cpp
+
+[33mcommit 3ba94504ef983b0b5df74157dcb2e4ecde83118e[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 3 18:20:04 2022 +0200
+
+    Update Task11.cpp
+
+[33mcommit 6abc273889fc467642a5938f22aeda29708813f2[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 3 17:53:44 2022 +0200
+
+    Update Task10.cpp
+
+[33mcommit e404eb32d3550d66dfab7244c3372d4fa80a8532[m
+Merge: 85947c3 7868d80
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Jan 3 17:53:26 2022 +0200
+
+    Merge pull request #13 from dkolev27/main
+    
+    Add files via upload
+
+[33mcommit 7868d8095a1419bdcb07e17d27ed72153c0f2f36[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Wed Dec 29 17:29:40 2021 +0200
+
+    Add files via upload
+
+[33mcommit 85947c3d6d128d64221008a66c8acff1eb38e7df[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Dec 24 14:03:43 2021 +0200
+
+    Update Task08.cpp
+
+[33mcommit 6b0fa5b636b550c25ba0f84d7e785db44e41db0e[m
+Merge: 00c4ca7 d2920b6
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Dec 24 13:33:56 2021 +0200
+
+    Merge pull request #12 from dkolev27/main
+    
+    Add files via upload
+
+[33mcommit d2920b6092a0417cfc91f700fdecd9371d3963bd[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Thu Dec 23 18:41:41 2021 +0200
+
+    Add files via upload
+
+[33mcommit 00c4ca7f8948483e03f1899ae72674562a41a2fc[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Dec 23 00:15:44 2021 +0200
+
+    Update Task07.cpp
+
+[33mcommit 3b296c4e8799415cdf577a8fe0e2c49c9b11a2d1[m
+Merge: 86c0d08 3961154
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Dec 23 00:09:15 2021 +0200
+
+    Merge pull request #11 from dkolev27/main
+    
+    Add files via upload
+
+[33mcommit 39611544ca2a895073725e8f8c18e7206fcb938b[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Wed Dec 22 18:41:27 2021 +0200
+
+    Add files via upload
+
+[33mcommit 86c0d08142e0d2c7d848fb333a8a09401d948362[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Dec 22 12:47:33 2021 +0200
+
+    Update README.md
+
+[33mcommit bef949c4fe518f8699e207cd37b79100876f242a[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 21 01:32:52 2021 +0200
+
+    Update README.md
+
+[33mcommit a7dd711d26ac63df9d13af18ecd6de2aaa3fef6c[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 21 01:31:51 2021 +0200
+
+    Update Task06.cpp
+
+[33mcommit 06bff8ec3a151f2a1345c1392bb46a73c4820d4b[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Dec 21 01:02:11 2021 +0200
+
+    Update README.md
+
+[33mcommit 1c1316d8d656deea7dc312236f4b55340ff9742d[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 20 19:35:22 2021 +0200
+
+    Update Task06.cpp
+
+[33mcommit 488c2f0c5abf4e64e5590802a5258bbb5af784e9[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 20 19:24:13 2021 +0200
+
+    Update Task05.cpp
+
+[33mcommit b143538810128f50568e00d0617e44b9d987c9ab[m
+Merge: 7d38be8 b81e290
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 20 19:08:06 2021 +0200
+
+    Merge pull request #10 from dkolev27/main
+    
+    Tasks05,06
+
+[33mcommit 7d38be8b41bd489c4b8cc5da00518c8def129b9f[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 20 18:51:56 2021 +0200
+
+    Update README.md
+
+[33mcommit ddcc2d594e519ea758006e8fa5fb2d7496851022[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 20 15:42:37 2021 +0200
+
+    Create README.md
+
+[33mcommit b81e290a0acfc65559014bde9b315b9ae9c60505[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Mon Dec 20 14:27:53 2021 +0200
+
+    remastered_2
+
+[33mcommit 32b15f00a945ad7a90ee19261ec98f5bdb120535[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Mon Dec 20 09:22:55 2021 +0200
+
+    Add files via upload
+
+[33mcommit f908146e0efe8e8c53217f0269317f7f4909727d[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Mon Dec 20 09:22:19 2021 +0200
+
+    Task05
+
+[33mcommit db89a0b284c121f7099d4e7907628294e39dc8d5[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Dec 15 14:51:15 2021 +0200
+
+    Update Task07.cpp
+
+[33mcommit 381e8486aff71ce9f9e4e93655a56052c0583264[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Dec 15 14:47:26 2021 +0200
+
+    Delete Task06.cpp
+
+[33mcommit 01cf65e78c0477328f5d131408a2899cb07facd2[m
+Merge: 992f772 d8077b6
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Dec 15 14:47:05 2021 +0200
+
+    Merge pull request #8 from dkolev27/main
+    
+    Tasks06,07
+
+[33mcommit 992f7728575182313ec2819e748931cbac1da4ce[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 13 23:21:57 2021 +0200
+
+    Add files via upload
+
+[33mcommit 0f9b244a3876390bd478b337d12900cb2459875c[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 13 20:21:25 2021 +0200
+
+    Add files via upload
+
+[33mcommit 3bbd5113650527d052eb17bf148f84e48a79e5c8[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 13 19:10:53 2021 +0200
+
+    Update README.md
+
+[33mcommit 1ed5736a0e22db3138a9da4c0237b1a806d5c74b[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 13 16:12:04 2021 +0200
+
+    Update README.md
+
+[33mcommit d0828a7e22b7aa4746684e733722111682cdb754[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 13 16:10:51 2021 +0200
+
+    Create README.md
+
+[33mcommit d8077b6ed9256f2389599df071c05344cea06aef[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Sun Dec 12 16:26:59 2021 +0200
+
+    Add files via upload
+
+[33mcommit 5532a25df68a1f807e084cd467a4ea4889376fdf[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 6 22:25:27 2021 +0200
+
+    Update README.md
+
+[33mcommit 33719f333df13bcdb1ab5846bdf9dd913da2f623[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 6 22:05:34 2021 +0200
+
+    Update README.md
+
+[33mcommit 58c2198d599859e2593c2cd876ab785d4630e6d8[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 6 22:03:59 2021 +0200
+
+    Add files via upload
+
+[33mcommit 1494b479beb9ce58287ad5ad11cc2335a34dd967[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 6 22:02:09 2021 +0200
+
+    Update README.md
+
+[33mcommit 221a411152c318bca6a0a3ccd14560d7282bd633[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 6 21:17:30 2021 +0200
+
+    Update README.md
+
+[33mcommit c1b013244ecb10b52aa993ce817bf9a491630fb7[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Dec 6 16:11:47 2021 +0200
+
+    Create README.md
+
+[33mcommit 15e22811526cee58e9155e009c4445f68059a5cb[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Dec 4 17:55:13 2021 +0200
+
+    Update README.md
+
+[33mcommit e10f0afe56f4c8026bd5ea801ee25873509b0ed6[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Dec 4 17:39:13 2021 +0200
+
+    Add files via upload
+
+[33mcommit f78ee4f41f750cfc0cfbfc9516237bee47981533[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Dec 4 14:22:39 2021 +0200
+
+    Add files via upload
+
+[33mcommit 2670148b89362943211778fb31f58d0c4bd7285b[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Dec 1 01:16:36 2021 +0200
+
+    Update README.md
+
+[33mcommit 3877fc2da16fb04fa0d8c5a3b39ae73793fc4e70[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Dec 1 01:14:58 2021 +0200
+
+    Update README.md
+
+[33mcommit 73977dfb378801a8551af67836142dc8393ecbdd[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Dec 1 00:50:28 2021 +0200
+
+    Add files via upload
+
+[33mcommit cdc5b586b1372a08777cc6822e31ad5fe6ac54d6[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Dec 1 00:43:38 2021 +0200
+
+    Update README.md
+
+[33mcommit 2ce0f2dfc838367b0ee506961d6ba8200cef1667[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Dec 1 00:42:43 2021 +0200
+
+    Update README.md
+
+[33mcommit 15cff0ebe22e732c6d656608bf40c7d4da89531f[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 30 20:19:38 2021 +0200
+
+    Update README.md
+
+[33mcommit f41efe7611d71dd4df48428ef7cdcfcbe1c83a4f[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 30 20:16:38 2021 +0200
+
+    Add files via upload
+
+[33mcommit 6b0ab657f43fab76ae8bce287c5eb021973dcbb7[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 30 20:14:49 2021 +0200
+
+    Create README.md
+
+[33mcommit 2086a735464274cd53455e68fda6ff6e26954e61[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Nov 25 20:33:16 2021 +0200
+
+    Update Task02.cpp
+
+[33mcommit 29cb4a630bba8534974b921a65cadc631359d5ac[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Nov 25 20:29:52 2021 +0200
+
+    Update README.md
+
+[33mcommit 2d091c7dc238fd753abfba519092cc4e4d8907f2[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Nov 25 20:29:28 2021 +0200
+
+    Update README.md
+
+[33mcommit 37c6d63e9c355c817b63c0f8b085ab801b24eab6[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Nov 23 16:30:25 2021 +0200
+
+    Update README.md
+
+[33mcommit f3b122a2f966bb670943d4ce9c14baedc2ff80c8[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 22 21:25:14 2021 +0200
+
+    Add files via upload
+
+[33mcommit aad29026d5ae8a958233eea7f54e98f780755c07[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 22 21:24:51 2021 +0200
+
+    Delete task03.cpp
+
+[33mcommit dcd6cf065add53a0a465073fb7b0971e3ca005ad[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 22 21:23:44 2021 +0200
+
+    Add files via upload
+
+[33mcommit 24a81717ec256be850df34b3d8308f4cf6a19eff[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 22 21:22:42 2021 +0200
+
+    Update README.md
+
+[33mcommit cc2123cc3dc3e9ac6acf3a8e729fa3f0d8d11241[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 22 21:22:08 2021 +0200
+
+    Update README.md
+
+[33mcommit deaef04013c51fff27e923aa04aa63da2b48990e[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 22 16:18:01 2021 +0200
+
+    Create README.md
+
+[33mcommit 7201981e65701221dd72f04caf9f756c4ec6ba86[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Nov 19 16:55:43 2021 +0200
+
+    Add files via upload
+
+[33mcommit 767fa6631a57a1338174b06011c20325c56f369b[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Nov 19 16:52:02 2021 +0200
+
+    Update README.md
+
+[33mcommit 9c2690ef1360447ef245a9959cdd1e58c6f0845b[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Nov 19 16:51:38 2021 +0200
+
+    Update README.md
+
+[33mcommit 6d1b9254469576a12bf219ff2b31c74b9c943c81[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Nov 19 13:34:52 2021 +0200
+
+    Update Task05.cpp
+
+[33mcommit 684a6ed2da3dcb32fb8f958a8e747c9cf98ba838[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Nov 19 13:22:56 2021 +0200
+
+    Update Task05.cpp
+
+[33mcommit 4c76799da8d61902f7cf87c35cb269481ea71272[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Nov 19 13:20:16 2021 +0200
+
+    Update Task07.cpp
+
+[33mcommit 593e4a7a701a96569be20055ac0f9b85bd6599ac[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Nov 19 13:01:33 2021 +0200
+
+    Update README.md
+
+[33mcommit 216fdd840b250bc67bbca8e98210b74fc2309c48[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Nov 19 00:20:49 2021 +0200
+
+    Update Task04.cpp
+
+[33mcommit db383228641c9975e23f8ab1cd22ca3a77802ffe[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Nov 19 00:17:16 2021 +0200
+
+    Update Task08.cpp
+
+[33mcommit f91ba3fe2ecf8999441c0a4bd7cc54f2135603a2[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Nov 19 00:16:28 2021 +0200
+
+    Update Task08.cpp
+
+[33mcommit 49827841a11e7f81898dcdf7cabe119311ba0cec[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Nov 19 00:14:47 2021 +0200
+
+    Update Task08.cpp
+
+[33mcommit 479b623c8b8bf16e1b36417ec548a6da8abe7806[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Nov 18 23:56:45 2021 +0200
+
+    Update Task04.cpp
+
+[33mcommit 2fa953fb4fec4a9e1b96f732ff2a9dcfe06e1736[m
+Merge: 46f98fe eed1c04
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Nov 18 23:48:07 2021 +0200
+
+    Merge pull request #6 from dkolev27/main
+    
+    Tasks04,05,07,08
+
+[33mcommit 46f98fe59f27476c9af3d7264ed399c380fcbfa3[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Thu Nov 18 13:56:45 2021 +0200
+
+    Update README.md
+
+[33mcommit eed1c04cc213f91722cd51d288201aa9740232d3[m
+Merge: ba6894e 88e5cf4
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Wed Nov 17 12:03:06 2021 +0200
+
+    Merge pull request #4 from dkolev27/dkolev27-pract7-tasks
+    
+    Tasks 04,05,07,08
+
+[33mcommit 88e5cf42a80b1e60949d1695c08abfe5b0ecf577[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Wed Nov 17 12:01:09 2021 +0200
+
+    Tasks 04,05,07,08
+
+[33mcommit ba6894e8456dfdb462cf5e8381fdf92e183396f5[m
+Merge: c61022b 391643d
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Wed Nov 17 11:59:02 2021 +0200
+
+    Merge branch 'MariaGrozdeva:main' into main
+
+[33mcommit c61022b60e10867c23a968281b223454d9c1a252[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Wed Nov 17 11:54:54 2021 +0200
+
+    Delete Task05.cpp
+
+[33mcommit aabfc71599dd88fd6e7d4405b5f213a9cef53d33[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Wed Nov 17 11:54:37 2021 +0200
+
+    Delete Task07.cpp
+
+[33mcommit 5210478d380c6b6255ead7a7a3a6876bd539c749[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Wed Nov 17 11:54:16 2021 +0200
+
+    Delete Task04.cpp
+
+[33mcommit 5ea035c0c9b316a14c2b57f0cc9cb6e12a9dc93c[m
+Merge: 364edfc 1f92e28
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Tue Nov 16 20:04:39 2021 +0200
+
+    Merge pull request #3 from dkolev27/dkolev27-patch-1
+    
+    Tasks04,05,07
+
+[33mcommit 1f92e2879cb4b9e1bc44e3f6419861472e3cd4e7[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Tue Nov 16 20:02:48 2021 +0200
+
+    Tasks04,05,07
+
+[33mcommit 391643dd64480759285d8cff47cae148eed07604[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 15 20:28:27 2021 +0200
+
+    Update README.md
+
+[33mcommit 7c6b69f34055621fef0a647b5f0842c238c85c14[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 15 20:27:54 2021 +0200
+
+    Update README.md
+
+[33mcommit 1469e906bf19743a0c4a104834c323c3c0786d3d[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 15 20:27:20 2021 +0200
+
+    Update README.md
+
+[33mcommit ebe2f782059d71fc0f042a71265bf14f00b35a99[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 15 20:26:04 2021 +0200
+
+    Update README.md
+
+[33mcommit 7b8fd281466863ec8c0b1fb224af0262ae6016da[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 15 19:57:50 2021 +0200
+
+    Update README.md
+
+[33mcommit f7238c91e2696c4f1d4893ff1d70f16b186a8e80[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 15 19:57:06 2021 +0200
+
+    Add files via upload
+
+[33mcommit 50a8767ea4aba3eed5cf2e2ca1417176e5bfdb8f[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 15 19:56:37 2021 +0200
+
+    Create README.md
+
+[33mcommit 5e85664c78b0552358d0385a054876f7f8445419[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 8 19:20:06 2021 +0200
+
+    Update README.md
+
+[33mcommit 7fef8aaf6eb306d407983fca61b787e5987f6822[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 8 19:18:12 2021 +0200
+
+    Update BullsAndCows.cpp
+
+[33mcommit f550dec0d0f2d1d9ba5a06c790a55ba3d0772f09[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 8 19:11:55 2021 +0200
+
+    Update README.md
+
+[33mcommit b6a8bfb4041bd4ee26694bc01dc14cc597fa2768[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 8 19:09:52 2021 +0200
+
+    Update README.md
+
+[33mcommit 6aa7356b5e8e32b025244c1a4b226f922d5b6c9b[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 8 19:07:10 2021 +0200
+
+    Add files via upload
+
+[33mcommit b29521d7e290bec60f4a532e805721e7022eadb4[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 8 19:06:05 2021 +0200
+
+    Create README.md
+
+[33mcommit 6d9580bcfd45f36834015e82801799c9ac829ac5[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Nov 7 17:59:54 2021 +0200
+
+    Update README.md
+
+[33mcommit 6ac5321e01eb03789858dba1952f8ce22482de50[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Nov 7 17:59:21 2021 +0200
+
+    Update task09.cpp
+
+[33mcommit c0a3b42a5e9f878f776ae847be8468e5a262f369[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Nov 7 17:58:42 2021 +0200
+
+    Create task09.cpp
+
+[33mcommit d093b981f4e5c73207f9ced233a4033456283d7e[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Nov 6 15:06:54 2021 +0200
+
+    Update Task02.cpp
+
+[33mcommit 4f71dce0dee4efd2f3243b5efeb7fe49d7b9fe39[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Nov 6 15:06:32 2021 +0200
+
+    Update Task06.cpp
+
+[33mcommit 12b106c7b5ef81537f6066df8e1c2c7de61b813e[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Nov 6 15:05:56 2021 +0200
+
+    Update Task03.cpp
+
+[33mcommit f29badf630f7d7d937322ca24b6ea5f871b8be21[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Nov 6 15:05:12 2021 +0200
+
+    Update Task02.cpp
+
+[33mcommit 478394e29eb190749ae9add19275b514eddc88cf[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Nov 6 15:04:35 2021 +0200
+
+    Update Task08.cpp
+
+[33mcommit 90dc4549e70ba7234b1753a152dd14a386eb9f0f[m
+Merge: 77d8907 364edfc
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Nov 6 15:01:55 2021 +0200
+
+    Merge pull request #3 from dkolev27/main
+    
+    Tasks02,03,06,08
+
+[33mcommit 77d890745e15b44c00228bd7f3e268cd4a080355[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Nov 6 12:53:39 2021 +0200
+
+    Update Task01_c.cpp
+
+[33mcommit 95432d3c423182e2ea664280f04948e67499ee98[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Nov 6 12:51:08 2021 +0200
+
+    Update Task01_a.cpp
+
+[33mcommit 056f5464ed706949876189040fa9f3ce7f36138f[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Nov 6 12:48:11 2021 +0200
+
+    Update README.md
+
+[33mcommit 364edfc6195cf2d2e5d7046ef2186f5dc4964622[m
+Merge: 6982895 6750e09
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Sat Nov 6 09:37:52 2021 +0200
+
+    Merge pull request #2 from dkolev27/dkolev27-Task08
+    
+    Add files via upload
+
+[33mcommit 6750e09b9ec82f31fb86bdb7d74b204328a9e522[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Sat Nov 6 09:36:13 2021 +0200
+
+    Add files via upload
+    
+    За последния вход не работеше на твоето решение.
+
+[33mcommit e78eccd0ad60eb30777fd0fb52d479417278d31f[m
+Author: Blagovesta Zareva <46886255+bzareva@users.noreply.github.com>
+Date:   Sat Nov 6 07:14:04 2021 +0200
+
+    Update Task01_c.cpp
+
+[33mcommit a98baf11053670bf9e58943508bd9c37a5962f8a[m
+Author: Blagovesta Zareva <46886255+bzareva@users.noreply.github.com>
+Date:   Sat Nov 6 07:13:13 2021 +0200
+
+    Update Task01_c.cpp
+
+[33mcommit 1306149f93b027dde318184d59af580d326bb403[m
+Author: Blagovesta Zareva <46886255+bzareva@users.noreply.github.com>
+Date:   Sat Nov 6 07:10:03 2021 +0200
+
+    Update Task01_a.cpp
+
+[33mcommit 12a336a26cd4c5317a4c2cb3a1f3b28cf1e42406[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Nov 5 22:56:56 2021 +0200
+
+    Delete Task01_c.cpp
+
+[33mcommit 55a6bba709165aa4ba9bee7e6666e67ce86914ec[m
+Merge: fd36dc6 a3f3bbf
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Nov 5 22:55:20 2021 +0200
+
+    Merge pull request #2 from Prisadashki/main
+    
+    Task01_c.cpp
+
+[33mcommit fd36dc6b903322be1100cb3b6be6c9d7d1a04296[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Fri Nov 5 22:04:07 2021 +0200
+
+    Update README.md
+
+[33mcommit 698289540d719727c27068292cb84492050c4b2c[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Fri Nov 5 18:15:53 2021 +0200
+
+    Delete Task06.cpp
+
+[33mcommit 17826003c0daf44287a0cf8ca4fe26b433e992e2[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Fri Nov 5 18:15:41 2021 +0200
+
+    Delete Task03.cpp
+
+[33mcommit 1047a9fd5528bd0cc1ea658fb3196e8d1a1a82c0[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Fri Nov 5 18:15:24 2021 +0200
+
+    Delete Task02.cpp
+
+[33mcommit a9ef83cf179b336d9eab6f22aad6c66b69524f88[m
+Merge: 13a8064 999f6b2
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Fri Nov 5 18:11:12 2021 +0200
+
+    Merge pull request #1 from dkolev27/dkolev27-Tasks-02,03,06
+    
+    Add files via upload
+
+[33mcommit 999f6b2a552557fa0335eac16dcb722a1187cd25[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Fri Nov 5 18:09:36 2021 +0200
+
+    Add files via upload
+
+[33mcommit 13a8064d93b93fa9fea3a0d0e4de6388be0c0fbe[m
+Author: Dimitar Kolev <63787309+dkolev27@users.noreply.github.com>
+Date:   Fri Nov 5 17:25:15 2021 +0200
+
+    Add files via upload
+
+[33mcommit a3f3bbf6248848f923661fe8ae4b84b277e868ad[m
+Author: Krasimir <92753014+Prisadashki@users.noreply.github.com>
+Date:   Fri Nov 5 11:26:50 2021 +0200
+
+    Add files via upload
+
+[33mcommit dcab6619b0e9fdab9ee453266197b1e2094d0198[m
+Author: Krasimir <92753014+Prisadashki@users.noreply.github.com>
+Date:   Fri Nov 5 11:21:35 2021 +0200
+
+    Add files via upload
+
+[33mcommit 5a855d5f60dbf52be17c91d5d595337e8b6f0858[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Nov 3 15:04:48 2021 +0200
+
+    Add files via upload
+
+[33mcommit 6170688bf700dcda1abad4e562d6910069790b6e[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Nov 3 14:30:23 2021 +0200
+
+    Update README.md
+
+[33mcommit dba16b54b4dfe8db878588142fe5ec58f3d36519[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Wed Nov 3 14:28:05 2021 +0200
+
+    Update README.md
+
+[33mcommit ccf36522bb1320c06767a8efdf1c6b41ccbc5152[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 1 19:19:35 2021 +0200
+
+    Create README.md
+
+[33mcommit 4d760c2a97709577f722c9e3f6ce8ce5d4b62397[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 1 14:41:31 2021 +0200
+
+    Update README.md
+
+[33mcommit de2e186dbd0202129564afaf0233dca532855fe4[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Nov 1 14:40:18 2021 +0200
+
+    Update README.md
+
+[33mcommit bcaa24329831be667a6003fbf9307fdbec993bf6[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 26 14:14:07 2021 +0300
+
+    Update README.md
+
+[33mcommit c066c66fc3bab3dd67c77e296442e98fa2b37778[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 26 14:13:40 2021 +0300
+
+    Update README.md
+
+[33mcommit 09ee4cf31908dbaebbf3ee8fa8d9d9ccbedbdf82[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 25 22:56:18 2021 +0300
+
+    Add files via upload
+
+[33mcommit a5590c04db530b3d6012d5a2724e9f6b1822978d[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 25 22:19:35 2021 +0300
+
+    Add files via upload
+
+[33mcommit a5d6d12f7e1c506d8e2d854be2e9d67c6b44c9a9[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 25 21:52:58 2021 +0300
+
+    Update Task02.cpp
+
+[33mcommit 635ba3889f12f4605eae14af6ffd40f2340ac91c[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 25 21:50:43 2021 +0300
+
+    Update Task02.cpp
+
+[33mcommit 3beb7fbffb2fdb5b4e9f4b33daffd5a6cd3510cf[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 25 21:50:26 2021 +0300
+
+    Update Task02.cpp
+
+[33mcommit 5ec1f9aa98f22e197963c5257263ffce410242ec[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 25 21:48:52 2021 +0300
+
+    Update Task02.cpp
+
+[33mcommit a1d3451ce0a50b53df9fba54c14b662e14576c20[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 25 19:40:07 2021 +0300
+
+    Add files via upload
+
+[33mcommit 3d3956d248f1ce7b156f4c332ed80a14859612e1[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 25 19:24:15 2021 +0300
+
+    Add files via upload
+
+[33mcommit 6fb535f7b6d6a52487f6e2837fd07154d368966a[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 25 19:15:15 2021 +0300
+
+    Update README.md
+
+[33mcommit 0b6a2b33f7b741d372b1af77e353e923fc36ee47[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 25 19:12:10 2021 +0300
+
+    Add files via upload
+
+[33mcommit ea6cfd293507b73f9b471a887b2e26d1a23ee226[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 25 16:06:18 2021 +0300
+
+    Update README.md
+
+[33mcommit 9bdd9bf863295f8d33eef32a6560ae256dfa3451[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 25 16:02:43 2021 +0300
+
+    Create README.md
+
+[33mcommit 5cd838ccbc00c524932cb587eda5914ace180bce[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 23 16:07:45 2021 +0300
+
+    Update README.md
+
+[33mcommit 0e2f7a55b7d5adebeb35e02b7e390f16865d8e10[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 23 16:07:16 2021 +0300
+
+    Update README.md
+
+[33mcommit 96bf390553363556d83d76611767e81c3182b0d9[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 18 18:24:04 2021 +0300
+
+    Update README.md
+
+[33mcommit ae418f844b76678442cbf0e7ea39c8235e4c78ad[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 18 18:23:30 2021 +0300
+
+    Update README.md
+
+[33mcommit 952b221bd0641e6d693a3c07d90a80ea47f2b1f1[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 18 18:14:18 2021 +0300
+
+    Update README.md
+
+[33mcommit 40c03d29d0ee0b21b180f50ef27b5c52e8400ffe[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 18 18:12:35 2021 +0300
+
+    Add files via upload
+
+[33mcommit a179f6d9baff5c2875a1ed02c9a6a6994cd74306[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 18 17:18:21 2021 +0300
+
+    Add files via upload
+
+[33mcommit 1cfc7baebd11cd46e4fa6db860d0ecda03592e37[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 18 16:08:07 2021 +0300
+
+    Create README.md
+
+[33mcommit 493edbf73b67876d8c47baa61e7852fa4318cc83[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 18 16:06:56 2021 +0300
+
+    Delete Pract_03/New folder directory
+
+[33mcommit b0ba50e59d7ff681147b61b186b11ec9a9d50af7[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 18 16:06:08 2021 +0300
+
+    Add files via upload
+
+[33mcommit 7684f5f5d6db429fa93b384f93dd3a7467c3e70b[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 18 16:05:52 2021 +0300
+
+    Delete Pract_03/New folder directory
+
+[33mcommit b1fa70536bae37f56f55e2354e33c116241cf7b2[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 18 16:05:03 2021 +0300
+
+    Add files via upload
+
+[33mcommit b687ba124ccda22f70e9ac83ed35cb6b75250486[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Oct 17 13:03:26 2021 +0300
+
+    Update README.md
+
+[33mcommit 8dcb40d6063683d5633323e5de62cb402a3a0a93[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Oct 17 13:02:49 2021 +0300
+
+    Update README.md
+
+[33mcommit 6a5f52902f2d08a535a01df410f1409252399991[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Oct 17 12:58:11 2021 +0300
+
+    Update README.md
+
+[33mcommit ac4e37b0d90b257be188c33fcd4abfbc5d37a9e9[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Oct 17 00:17:51 2021 +0300
+
+    Update README.md
+
+[33mcommit ebb104ee2ef0b7bacd2c21965b35068dba7027fc[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Oct 17 00:15:05 2021 +0300
+
+    Update README.md
+
+[33mcommit 4f7d4a850b01c26dc1ba210395bbd36d8d7d0256[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Oct 17 00:10:48 2021 +0300
+
+    Create README.md
+
+[33mcommit 9b04c13ba633015a843ba55cc8d0f626e49c7a21[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Oct 17 00:10:33 2021 +0300
+
+    Update README.md
+
+[33mcommit 2be0168c08cc70b6d08059ac92c0d10d31558edf[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Oct 17 00:10:19 2021 +0300
+
+    Update README.md
+
+[33mcommit 4be34a2f6af5422050d9d5bea9c7a7c6009b41c2[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 12 02:43:11 2021 +0300
+
+    Update README.md
+
+[33mcommit 5f571f16e0dbb0b5c184c7c668635a27c19b9016[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 12 02:42:22 2021 +0300
+
+    Rename if.cpp to Grades.cpp
+
+[33mcommit 82a8fe1aeb797304a495078bb8f1f6f81518a493[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 11 23:21:10 2021 +0300
+
+    Update README.md
+
+[33mcommit 6b707ef8a2065768b6014e1cabc10637d7f1a5b6[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 11 23:20:02 2021 +0300
+
+    Delete Operator++.cpp
+
+[33mcommit c72a293eb5046d493b2f71620dfb2053b4654698[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 11 23:19:36 2021 +0300
+
+    Update README.md
+
+[33mcommit d7f5649b75ebc34445ea3767a5c17c99a752bde2[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 11 22:23:39 2021 +0300
+
+    Update Operator++.cpp
+
+[33mcommit 0970eb16261bca1eac93a1827a51cc37a433b2d5[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 11 22:09:50 2021 +0300
+
+    Add files via upload
+
+[33mcommit 5dc22db930d13a1847643cd5049d095b256f28b5[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 11 21:58:22 2021 +0300
+
+    Update README.md
+
+[33mcommit 7d27e3d85223f7e10475007bd2f4019a0d9c15d2[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 11 21:57:55 2021 +0300
+
+    Update README.md
+
+[33mcommit 8c5545cf7d59ef2700b04f8b62a5200e12417452[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 11 21:51:13 2021 +0300
+
+    Update README.md
+
+[33mcommit 834f8b16cee22177e03f6001f4ac76da24e3b178[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 11 21:48:58 2021 +0300
+
+    Update README.md
+
+[33mcommit 5f0bd7c5921d43da93f75f7a84d5e0c67cde129e[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 11 21:46:45 2021 +0300
+
+    Update README.md
+
+[33mcommit 4b47c19e623d7ee2e4617800601e219dedf52238[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 11 21:46:19 2021 +0300
+
+    Update README.md
+
+[33mcommit 33f415128ff4521b49823412f86c78ac436382f9[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 11 21:43:12 2021 +0300
+
+    Update README.md
+
+[33mcommit 8bdc7442a71321e9e47881ec6090a2a62c8c4f9e[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 11 21:42:30 2021 +0300
+
+    Update README.md
+
+[33mcommit c11fd6c2d0c8fba6eba15a0c873d736d74c3a030[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 11 21:41:46 2021 +0300
+
+    Create README.md
+
+[33mcommit d609d9fecccf7f7d0d768780194a824e1caa1d73[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 11 21:39:20 2021 +0300
+
+    Add files via upload
+
+[33mcommit 8d165a30b460776157dadbc3f795b7d207680c9e[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 11 21:37:51 2021 +0300
+
+    Update README.md
+
+[33mcommit fe8f7f36ae5a2a38b382ab737ee429b3c3f18888[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 11 21:36:52 2021 +0300
+
+    Update README.md
+
+[33mcommit c7c8b65b518329e77afabd3d866f0653e6f182d0[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sun Oct 10 01:40:16 2021 +0300
+
+    Update README.md
+
+[33mcommit 7fac45485ff6ac3c89ddd61a91755ba641874875[m
+Author: Blagovesta Zareva <46886255+bzareva@users.noreply.github.com>
+Date:   Tue Oct 5 22:09:11 2021 +0300
+
+    Add files via upload
+
+[33mcommit 7a969257722ca1acc00a6f44a81722d2a02d7576[m
+Author: Blagovesta Zareva <46886255+bzareva@users.noreply.github.com>
+Date:   Tue Oct 5 22:08:27 2021 +0300
+
+    Delete Casting-and-operators.cpp
+
+[33mcommit eeb60f5130024d07346ceb50e8fd30d9f0a94ef6[m
+Author: Blagovesta Zareva <46886255+bzareva@users.noreply.github.com>
+Date:   Tue Oct 5 22:08:03 2021 +0300
+
+    Add files via upload
+
+[33mcommit 962299a8a6c978d004b6e29ee8c3caaa6c8df266[m
+Author: Blagovesta Zareva <46886255+bzareva@users.noreply.github.com>
+Date:   Tue Oct 5 22:07:47 2021 +0300
+
+    Delete Casting-and-operators.cpp
+
+[33mcommit af12a2a2b3fb0a256e1657b79f657c07562fcb8c[m
+Author: Blagovesta Zareva <46886255+bzareva@users.noreply.github.com>
+Date:   Tue Oct 5 22:06:15 2021 +0300
+
+    Update Casting-and-operators.cpp
+
+[33mcommit 98b806d111a70e45672cd6c5c2a882bb8fd1cc8f[m
+Author: Blagovesta Zareva <46886255+bzareva@users.noreply.github.com>
+Date:   Tue Oct 5 22:05:27 2021 +0300
+
+    Update Casting-and-operators.cpp
+
+[33mcommit dc12ab5db639722b1e20ace8160e4a95a8641ef4[m
+Author: Blagovesta Zareva <46886255+bzareva@users.noreply.github.com>
+Date:   Tue Oct 5 22:04:44 2021 +0300
+
+    Add files via upload
+
+[33mcommit b0873efad073e708d9ebd9f768e64ccdf3101061[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Tue Oct 5 16:20:46 2021 +0300
+
+    Update README.md
+
+[33mcommit f24aa910cd7e4e5050ea1c3b3f6e0394a861dd20[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 4 22:57:01 2021 +0300
+
+    Update README.md
+
+[33mcommit 3ec4d17d028af425a9bc54da4cf1853746b046a5[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 4 22:55:34 2021 +0300
+
+    Update README.md
+
+[33mcommit 2b735d27895fe1290fb389d3ebce014e609b062c[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 4 22:55:09 2021 +0300
+
+    Update Task.cpp
+
+[33mcommit 3ede38c6b56b09b5c49616f13f0dffc8fd416b7b[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 4 22:53:52 2021 +0300
+
+    Add files via upload
+
+[33mcommit 9c6e96f95066c4625bf2de86555df404624d3feb[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 4 22:44:24 2021 +0300
+
+    Update README.md
+
+[33mcommit 364332af82333bd6a428b42e1effb934855d2b83[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 4 22:44:07 2021 +0300
+
+    Update README.md
+
+[33mcommit e35358db5e0c644896826dbea4708487e48d2e78[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 4 22:42:54 2021 +0300
+
+    Update README.md
+
+[33mcommit 64d95b43c32b573b96367769081e459d2fed17f8[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 4 22:41:52 2021 +0300
+
+    Update README.md
+
+[33mcommit b42ad591c6fb8ebe1f1abc9d8799e19a06a06b53[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 4 22:41:12 2021 +0300
+
+    Update README.md
+
+[33mcommit 3d69895e7b75892178fc009d6672ce8c6b519663[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 4 22:40:15 2021 +0300
+
+    Update README.md
+
+[33mcommit 6b66e3004f3c3a39a131c50985a17dd4a0320876[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 4 22:36:01 2021 +0300
+
+    Update Operators.cpp
+
+[33mcommit 0851934dc0dc41dcf6ac886cac0fcefe018b08e2[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 4 22:28:00 2021 +0300
+
+    Update README.md
+
+[33mcommit 23ef6b997cbed53a8249ac307da0f2be77e54557[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 4 22:22:49 2021 +0300
+
+    Add files via upload
+
+[33mcommit 8d07b07cb39e31aac6314c4c10989ead6c63ff60[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 4 22:22:10 2021 +0300
+
+    Update README.md
+
+[33mcommit 14f49331a5f5b6e910e84d0c61897368932291b2[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Mon Oct 4 22:20:33 2021 +0300
+
+    Update README.md
+
+[33mcommit 6bb60f365fd4dc0949d19d230c994b8f0e9a1679[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 2 18:33:03 2021 +0300
+
+    Update README.md
+
+[33mcommit 2eeaae138e486a7cb3b4183b3d56183807dc3491[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 2 17:30:54 2021 +0300
+
+    Update README.md
+
+[33mcommit 51816d23b5c824d0a74068bff78a19e9a3497d7b[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 2 17:22:13 2021 +0300
+
+    Add files via upload
+
+[33mcommit 7484078fa977d6ccceb41599bd4f529cdbfa490b[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 2 17:19:11 2021 +0300
+
+    Delete Pract. 01
+
+[33mcommit 637e4ba56b15d22d0e5b16f98888d1bdd697eb50[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 2 17:19:01 2021 +0300
+
+    Create Pract. 01
+
+[33mcommit baf876adef053078fdfed58089485d12ce00111a[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 2 14:34:27 2021 +0300
+
+    Delete New folder directory
+
+[33mcommit 01b61a9cf3562e9098759112259e2e304d5805d1[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 2 14:34:00 2021 +0300
+
+    Add files via upload
+
+[33mcommit be169424d6ae4704af698cb042dc0a6c77c27214[m
+Author: MariaGrozdeva <64608453+MariaGrozdeva@users.noreply.github.com>
+Date:   Sat Oct 2 14:23:08 2021 +0300
+
+    Create README.md
